@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quotelint"
+version = "0.1.0"
+description = "QuoteLint 报价单体检：纯本地、零依赖的报价单检查 CLI（行金额/小计/税额/价税合计复算、同品多价、有效期过期）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+quotelint = "quotelint.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["quotelint*"]
